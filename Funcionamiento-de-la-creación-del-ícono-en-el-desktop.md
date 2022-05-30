@@ -1,1 +1,1 @@
-xd
+En este código lo que se hace es entrar al desktop, donde se indica la version del juego, su nombre y se escribe la imagen de referencia del ícono (dirección de encuentro), para posteriormente igual ubicar el ejecutable, el tipo y desde donde se va a ejecutar.
